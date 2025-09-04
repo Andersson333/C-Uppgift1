@@ -1,0 +1,14 @@
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\bin\Debug\net8.0\L0002B_ConsolCalc.exe
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\bin\Debug\net8.0\L0002B_ConsolCalc.deps.json
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\bin\Debug\net8.0\L0002B_ConsolCalc.runtimeconfig.json
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\bin\Debug\net8.0\L0002B_ConsolCalc.dll
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\bin\Debug\net8.0\L0002B_ConsolCalc.pdb
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.AssemblyInfoInputs.cache
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.AssemblyInfo.cs
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.csproj.CoreCompileInputs.cache
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.dll
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\refint\L0002B_ConsolCalc.dll
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.pdb
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\L0002B_ConsolCalc.genruntimeconfig.cache
+C:\Users\Filip\source\repos\L0002B_ConsolCalc\L0002B_ConsolCalc\obj\Debug\net8.0\ref\L0002B_ConsolCalc.dll

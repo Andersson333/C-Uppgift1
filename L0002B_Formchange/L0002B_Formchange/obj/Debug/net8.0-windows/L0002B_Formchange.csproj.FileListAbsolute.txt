@@ -1,0 +1,16 @@
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\bin\Debug\net8.0-windows\L0002B_Formchange.exe
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\bin\Debug\net8.0-windows\L0002B_Formchange.deps.json
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\bin\Debug\net8.0-windows\L0002B_Formchange.runtimeconfig.json
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\bin\Debug\net8.0-windows\L0002B_Formchange.dll
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\bin\Debug\net8.0-windows\L0002B_Formchange.pdb
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.Form1.resources
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.csproj.GenerateResource.cache
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.AssemblyInfoInputs.cache
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.AssemblyInfo.cs
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.csproj.CoreCompileInputs.cache
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.dll
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\refint\L0002B_Formchange.dll
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.pdb
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\L0002B_Formchange.genruntimeconfig.cache
+C:\Users\Filip\source\repos\L0002B_Formchange\L0002B_Formchange\obj\Debug\net8.0-windows\ref\L0002B_Formchange.dll
